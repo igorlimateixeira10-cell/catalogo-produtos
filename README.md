@@ -1,16 +1,19 @@
-# React + Vite
+# ⚡ CatálogoPro - Neural Product System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicação front-end desenvolvida em **React** com **Vite** para gerenciamento de um catálogo de produtos interativo, criada como prática acadêmica.
 
-Currently, two official plugins are available:
+## 🚀 Funcionalidades
+* **Componentes Reutilizáveis:** Estrutura modularizada com o componente `ProdutoCard`.
+* **Listagem Dinâmica:** Renderização de itens utilizando `.map()` e busca em tempo real.
+* **Formulário Controlado:** Cadastro dinâmico de novos produtos validando campos obrigatórios (nome, preço e descrição).
+* **Persistência de Dados:** Integração com o `localStorage` e simulação de requisição de dados com `useEffect`.
+* **Design Moderno:** Estilização responsiva e limpa utilizando **Tailwind CSS**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tecnologias Utilizadas
+* **React**
+* **Vite**
+* **Tailwind CSS**
+* **JavaScript (ES6+)**
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+Desenvolvido por **Igor Teixeira**.
